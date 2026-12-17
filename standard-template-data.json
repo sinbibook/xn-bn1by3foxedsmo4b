@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.2.0",
-    "generatedAt": "2026-12-17T06:52:32.003296495Z",
+    "version": "1.3.0",
+    "generatedAt": "2026-12-17T06:55:47.114233158Z",
     "templateType": "trip_c2",
     "propertyId": "3a372b71-98be-4d81-a7e8-22b8153ca39a",
     "homepageId": "01a20b64-40bc-7ab1-ad0f-19e1d79a3bdd"
@@ -22,7 +22,7 @@
     "checkin": "14:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 14시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 18시 00분\n※ 저녁 10시 이후 입실 시 반드시 펜션으로 사전 연락 부탁드립니다.",
-    "usageGuide": "[공지사항]\n- 객실 내 개인 전기후라이팬 (개인 취사 도구) 지참 및 반입 불가\n- 금강산 객실 리모델링으로 구조 변경: 원룸 - 복층 (예약 시 참고 부탁드립니다.)\n\n[입퇴실안내]\n- 입실: 14시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 18시 00분\n※ 저녁 10시 이후 입실 시 반드시 펜션으로 사전 연락 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 14세 이상\n- 아동: 24개월 이상~14세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n\n[개별바베큐]\n- 바베큐 형태: 숯불 바베큐 (객실 앞 데크 / 개별 바베큐)\n- 이용 요금: 2인/4인: 20,000원, 6~7명: 30,000원, 10명: 40,000원 (1박기준/현장결제)\n- 이용 시간: 제한없음\n※ 비수기는 19:30\n- 신청 시간: ~ 20:00\n※ 숯, 그릴, 버너 등 개인 바베큐 도구 지참 불가\n※ 전기그릴은 사용 불가합니다.\n\n[조식 서비스]\n※ 조식 이용 방법 \n- 예약방법 : 입실 하루 전까지 신청(펜션으로 유선 예약 필수) \n- 이용방법 : 당일 오전 8:30까지 안내실 방문 \n- 주의사항 : 미예약 시 이용이 어려울 수 있습니다. \n\n[양식] \n- 이용 요금:무료\n- 메뉴: 빵, 우유, 커피, 옛날 토스트\n- 이용 장소: 갤러리\n- 이용 시간: 08:30 ~ 09:30\n\n[한식] \n- 요금: 1인 13,000원\n- 메뉴: 갈치조림/ 갈치구이/ 멸치쌈밥/ 전복죽/ 전복찜/ 한우곰탕/ 한우전골/ 삼겹살\n- 이용 장소: 카페 or 객실\n- 이용 시간: 08:30 ~ 09:30\n\n[부대시설]\n[바베큐 세트]\n- 메뉴: 밥, 된장찌개, 밑반찬, 돼지고기(150g), 상추\n- 비용: 1인분 30,000원 (인원수에 맞추어 주문) (1박기준/현장결제)\n- 1일 전 사전 예약 필수\n\n[노래방]\n- 위치: 백두산 객실에 위치\n- 이용 요금: 무료\n- 이용 시간: 19:00 ~ 21:00\n\n[낚시]\n- 종류: 낚시배 알선 / 갯바위 낚시 (깨끗한 넓은 바다 갯바위에서 가능)\n- 낚시 도구 개인 지참\n\n[갤러리]\n- 동화 같은 집에서 수석과 예쁜 꽃들로 구경 가능, 맥관 아트 공예 체험 가능 (사전 예약 필수)\n\n[회]\n- 요금: 1인 35,000원 / 2인 이상 주문 가능\n- 메뉴: 회 (매운탕 포함)\n- 이용 장소: 카페 or 객실\n- 이용 시간: 08:00 ~ 20:00\n※ 2일 전 사전 예약 필수\n\n[교통편]\n※ 네비게이션에 아래 주소를 입력해주세요.\n\n- 지번 주소 : 경남 남해군 남면 홍현리 1436-2\n- 도로명 주소 : 경남 남해군 남면 남면로 788-11",
+    "usageGuide": "- 객실 내 개인 전기후라이팬 (개인 취사 도구) 지참 및 반입 불가\n- 금강산 객실 리모델링으로 구조 변경: 원룸 - 복층 (예약 시 참고 부탁드립니다.)\n\n[입퇴실안내]\n- 입실: 14시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 18시 00분\n※ 저녁 10시 이후 입실 시 반드시 펜션으로 사전 연락 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 14세 이상\n- 아동: 24개월 이상~14세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 15,000원, 아동 1인 10,000원, 유아 무료\n(1박기준/현장결제)\n\n[개별바베큐]\n- 바베큐 형태: 숯불 바베큐 (객실 앞 데크 / 개별 바베큐)\n- 이용 요금: 2인/4인: 20,000원, 6~7명: 30,000원, 10명: 40,000원 (1박기준/현장결제)\n- 이용 시간: 제한없음\n※ 비수기는 19:30\n- 신청 시간: ~ 20:00\n※ 숯, 그릴, 버너 등 개인 바베큐 도구 지참 불가\n※ 전기그릴은 사용 불가합니다.\n\n[조식 서비스]\n※ 조식 이용 방법 \n- 예약방법 : 입실 하루 전까지 신청(펜션으로 유선 예약 필수) \n- 이용방법 : 당일 오전 8:30까지 안내실 방문 \n- 주의사항 : 미예약 시 이용이 어려울 수 있습니다. \n\n[양식] \n- 이용 요금:무료\n- 메뉴: 빵, 우유, 커피, 옛날 토스트\n- 이용 장소: 갤러리\n- 이용 시간: 08:30 ~ 09:30\n\n[한식] \n- 요금: 1인 13,000원\n- 메뉴: 갈치조림/ 갈치구이/ 멸치쌈밥/ 전복죽/ 전복찜/ 한우곰탕/ 한우전골/ 삼겹살\n- 이용 장소: 카페 or 객실\n- 이용 시간: 08:30 ~ 09:30\n\n[부대시설]\n[바베큐 세트]\n- 메뉴: 밥, 된장찌개, 밑반찬, 돼지고기(150g), 상추\n- 비용: 1인분 30,000원 (인원수에 맞추어 주문) (1박기준/현장결제)\n- 1일 전 사전 예약 필수\n\n[노래방]\n- 위치: 백두산 객실에 위치\n- 이용 요금: 무료\n- 이용 시간: 19:00 ~ 21:00\n\n[낚시]\n- 종류: 낚시배 알선 / 갯바위 낚시 (깨끗한 넓은 바다 갯바위에서 가능)\n- 낚시 도구 개인 지참\n\n[갤러리]\n- 동화 같은 집에서 수석과 예쁜 꽃들로 구경 가능, 맥관 아트 공예 체험 가능 (사전 예약 필수)\n\n[회]\n- 요금: 1인 35,000원 / 2인 이상 주문 가능\n- 메뉴: 회 (매운탕 포함)\n- 이용 장소: 카페 or 객실\n- 이용 시간: 08:00 ~ 20:00\n※ 2일 전 사전 예약 필수\n\n[교통편]\n※ 네비게이션에 아래 주소를 입력해주세요.\n\n- 지번 주소 : 경남 남해군 남면 홍현리 1436-2\n- 도로명 주소 : 경남 남해군 남면 남면로 788-11",
     "reservationGuide": "- 객실 내 개인 전기후라이팬 (개인 취사 도구) 지참 및 반입 불가\n- 금강산 객실 리모델링으로 구조 변경: 원룸 - 복층 (예약 시 참고 부탁드립니다.)",
     "province": "도/시",
     "city": "시/군/구",
@@ -88,9 +88,17 @@
             "blockId": null
           },
           {
-            "id": "01a20b64-3b2e-7cbe-893e-de778a144c01",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a20b64-3118-710f-9acf-fa8903e30f19/main/1795487447251-j38wyae8u1.webp",
+            "id": "01a282c8-8b8f-71a8-bbff-77ce20bceb40",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a20b64-3118-710f-9acf-fa8903e30f19/main/1797490510285-9w6segibs8.jpg",
             "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a282c8-8b98-7bde-852c-d3b0530959a1",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a20b64-3118-710f-9acf-fa8903e30f19/main/1797490510283-yk6sgfcmgr.jpg",
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -98,7 +106,7 @@
           {
             "id": "01a20b64-3baa-7c71-90f4-aea6c9402dc0",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a20b64-3118-710f-9acf-fa8903e30f19/main/1795487447372-1iw08yiy1i.webp",
-            "sortOrder": 2,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -113,32 +121,32 @@
         "displayOrder": 1,
         "images": [
           {
-            "id": "01a20b8a-7e4c-7dcd-ae6c-5abc6cd46158",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/0073f9ca-d3dc-477b-af3c-8d612dfd96df/main/1795489955090-vl1dzq88bd.jpg",
+            "id": "01a282c8-9127-7ea6-abe1-8eaecbd52472",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/0073f9ca-d3dc-477b-af3c-8d612dfd96df/main/1797490511800-sh5fwq6ypm.jpg",
             "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a20b8a-7e7c-7118-8a70-02809d7e71a4",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/0073f9ca-d3dc-477b-af3c-8d612dfd96df/main/1795489955090-lc0bv0rsp0.webp",
+            "id": "01a282c8-90ef-7270-9b4f-2550ec677ae3",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/0073f9ca-d3dc-477b-af3c-8d612dfd96df/main/1797490511800-3yeyjofrsu.jpg",
             "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a20b8a-7e93-7a7d-8408-2721f9393866",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/0073f9ca-d3dc-477b-af3c-8d612dfd96df/main/1795489955091-3x7ah4mbcv.webp",
+            "id": "01a282c8-9116-7641-95d3-70993af7de22",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/0073f9ca-d3dc-477b-af3c-8d612dfd96df/main/1797490511800-bnnz89wlja.jpg",
             "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a20b8a-7e35-7d07-a11b-09bacef8a8cd",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/0073f9ca-d3dc-477b-af3c-8d612dfd96df/main/1795489955090-7dzcppq7nt.webp",
+            "id": "01a282c8-917d-7b29-a394-75b81b97e14b",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/0073f9ca-d3dc-477b-af3c-8d612dfd96df/main/1797490511801-p23c8tf9b6.jpg",
             "sortOrder": 3,
             "description": "",
             "isSelected": true,
@@ -344,7 +352,7 @@
           {
             "id": "01a282a2-9406-7099-b34d-286d06029a07",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/Q3knK7PCBFom.jpg",
-            "sortOrder": 1,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -354,7 +362,7 @@
           {
             "id": "01a282a2-a3c3-7e91-9801-b358c92b60dc",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/erXZQk5v1bdx.jpg",
-            "sortOrder": 2,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -362,7 +370,7 @@
           {
             "id": "01a282a2-b59a-7ef2-a462-05cd9658a878",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/7biXuveQHGAy.jpg",
-            "sortOrder": 3,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -370,7 +378,7 @@
           {
             "id": "01a282a2-ca9c-7e9b-bbc2-68f76a25af60",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/ESCcyDBMq0XI.jpg",
-            "sortOrder": 4,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -378,7 +386,7 @@
           {
             "id": "01a282a2-dbf7-73e9-989e-719b219b5d67",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/vn7Rzd2MCxPl.jpg",
-            "sortOrder": 5,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -386,7 +394,7 @@
           {
             "id": "01a282a2-e7fc-7a5c-b135-fbdc464c40a7",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/8A0TdrXytYFk.jpg",
-            "sortOrder": 6,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -394,7 +402,7 @@
           {
             "id": "01a282a2-f5f1-70c5-90ee-1780bd6f3d96",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/S7ayQ6CfcLdK.jpg",
-            "sortOrder": 7,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -402,7 +410,7 @@
           {
             "id": "01a282a3-02d0-73ff-8dc8-4c38a9829da1",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/OJE8YlI9mGbg.jpg",
-            "sortOrder": 8,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -410,7 +418,7 @@
           {
             "id": "01a282a3-0e3d-7aa1-ace6-79367da16b97",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/rqSxsv2UCuYa.jpg",
-            "sortOrder": 9,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -418,7 +426,7 @@
           {
             "id": "01a282a3-1a4d-77a7-9e72-416e60868be6",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/4H0ugisB2dpq.jpg",
-            "sortOrder": 10,
+            "sortOrder": 8,
             "description": "",
             "isSelected": true,
             "blockId": null
